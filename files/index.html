@@ -381,7 +381,7 @@ async function load(path = '') {
   } catch (e) {
     let msg = 'Не удалось загрузить список файлов.';
     if (e.status === 404)      msg = 'Папка <b>files/</b> не найдена в репозитории.';
-    else if (e.status === 403) msg = 'GitHub API временно ограничил запросы. Попробуй позже.';
+    else if (e.status === 403) msg = 'GitHub API упал. Решение: Зайдите в исходный код сайта и оттуда качайте файлы.';
     else if (e.status === 401) msg = 'Репозиторий приватный — API без токена его не отдаст.';
     statusEl.innerHTML = `<div class="error-msg">${msg}</div>`;
     return;
