@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#05080e">
+  <meta name="robots" content="noindex,follow">
+  <title>404 — Такой страницы не существует · AyONE</title>
+  <meta name="description" content="Такой страницы не существует. Вернись на главную AyONE.">
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="/assets/site.css">
+  <style>
+    body{min-height:100vh;display:flex;flex-direction:column;background:radial-gradient(ellipse at 76% 45%,rgba(95,105,125,.16),transparent 38%),#050505}
+    .nf-wrap{width:min(1040px,calc(100% - 36px));margin:auto;flex:1;display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:12px;padding:64px 0 54px}
+    .nf-copy{position:relative;z-index:2;animation:nf-enter .75s cubic-bezier(.16,1,.3,1) both}
+    .nf-code{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid rgba(255,255,255,.13);border-radius:999px;background:rgba(255,255,255,.035);color:#aaa;font:10px var(--mono);letter-spacing:.13em}
+    .nf-code i{width:6px;height:6px;border-radius:50%;background:#ddd;box-shadow:0 0 12px #fff}
+    .nf-copy h1{margin:18px 0 14px;font-size:clamp(34px,5vw,58px);line-height:1.04;letter-spacing:-.065em}
+    .nf-copy h1 span{color:#858585}
+    .nf-copy p{max-width:470px;color:#a1a1a1;font-size:14px;line-height:1.85}
+    .nf-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+    .nf-actions a{display:inline-flex;align-items:center;gap:8px;padding:11px 16px;border:1px solid rgba(255,255,255,.18);border-radius:999px;background:rgba(255,255,255,.06);color:#eee;font-size:12px;font-weight:700;transition:transform .2s,border-color .2s}
+    .nf-actions a.primary{background:#eee;color:#080808;border-color:#eee}
+    .nf-actions a:hover{transform:translateY(-2px);border-color:#fff}
+    .nf-art{display:flex;align-items:center;justify-content:center;min-height:340px;animation:nf-mascot .95s .12s cubic-bezier(.16,1,.3,1) both}
+    .nf-art img{display:block;width:min(100%,390px);max-height:460px;object-fit:contain;filter:grayscale(1) contrast(1.04) drop-shadow(0 22px 40px rgba(255,255,255,.09));animation:nf-float 5.5s ease-in-out 1s infinite}
+    @keyframes nf-enter{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes nf-mascot{from{opacity:0;transform:translate(28px,16px) scale(.96)}to{opacity:1;transform:translate(0,0) scale(1)}}
+    @keyframes nf-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+    @media(max-width:700px){.nf-wrap{grid-template-columns:1fr;padding:44px 0 38px;gap:0}.nf-art{min-height:230px;max-height:320px}.nf-art img{max-height:310px;width:min(76%,300px)}.nf-copy h1{font-size:clamp(34px,10vw,48px)}}
+    @media(prefers-reduced-motion:reduce){.nf-copy,.nf-art,.nf-art img{animation:none}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/"><span class="brand-mark">A</span> AyONE <small>~/404</small></a>
+    <nav class="navlinks" aria-label="Навигация">
+      <a href="/">Главная</a><a href="/blog/">Блог</a><a href="/distros.html">Дистрибутивы</a><a href="/files/">Файлы</a><a href="/ayos/">AyOS</a>
+    </nav>
+    <div class="nav-actions"><a class="icon-link" href="https://github.com/ayonelnx/ayonelnx.github.io" target="_blank" rel="noopener">GitHub ↗</a><button class="menu-toggle" data-menu-toggle aria-label="Открыть меню">☰</button></div>
+  </header>
+  <nav class="mobile-nav" data-mobile-menu><a href="/">Главная</a><a href="/blog/">Блог</a><a href="/distros.html">Дистрибутивы</a><a href="/files/">Файлы</a><a href="/ayos/">AyOS</a></nav>
+  <main class="nf-wrap">
+    <section class="nf-copy">
+      <div class="nf-code"><i></i> HTTP 404 · PAGE NOT FOUND</div>
+      <h1>Такой страницы<br>не существует<span>.</span></h1>
+      <p>Похоже, ссылка устарела или адрес был введён с ошибкой. Вернись на главную AyONE — там всё на своих местах.</p>
+      <div class="nf-actions"><a class="primary" href="/">← На главную</a><a href="/blog/">Открыть блог ↗</a></div>
+    </section>
+    <div class="nf-art"><img src="/ava.png" alt="Монохромный маскот AyONE смотрит направо"></div>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><span>© <span data-year></span> AyONE · 404</span><a href="/">← На главную</a></div></footer>
+  <script src="/assets/site.js" defer></script>
+  <script>document.querySelector('[data-year]').textContent=new Date().getFullYear()</script>
+</body>
+</html>
