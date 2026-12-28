@@ -86,3 +86,10 @@ body::before {
 @media (prefers-reduced-motion: reduce) {
   body::before { animation: none; }
 }
+
+/* The AyOS hero uses the same winter-night artwork with a colder blue grade. */
+.a-hero {
+  background:
+    linear-gradient(120deg, rgba(3,12,30,.84), rgba(4,17,37,.66) 55%, rgba(6,23,39,.82)),
+    url('/assets/banner.webp') center 46% / cover no-repeat;
+}
