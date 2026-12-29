@@ -1,43 +1,38 @@
-# AyONE — personal website
+# Ayone website
 
-Статический сайт AyONE: HTML, CSS и JavaScript без серверной базы данных и без GitHub REST API для чтения контента.
+React + TypeScript + Vite. The original DesignArena UI is kept as the foundation; the changes focus on content, route handling and the AyOS sub-site.
 
-## Структура
+## Pages
 
-- `/` — главная страница AyONE.
-- `/blog/` — статьи из `blog/posts/*.md`.
-- `/distros.html` — личные оценки дистрибутивов, перенесённые с текущей страницы.
-- `/files/` — каталог файлов из `files/`.
-- `/ayos/` — сайт AyOS в едином визуальном направлении, вдохновлённом EndeavourOS и CachyOS.
-- `/ayos/docs/` — короткие документы по AyOS.
-- `/assets/` — общие стили и скрипты.
+- `/` — original Ayone portfolio and home page.
+- `/blog/` — Markdown posts from `blog/posts/`.
+- `/distros.html` — subjective Linux distribution overview based on the existing Ayone list.
+- `/files/` — files from `files/` with search, preview and direct links.
+- `/ayos/` — AyOS landing page.
+- `/ayos/docs/` — AyOS documentation index.
+- `/ayos/docs/reconstruction.html` — 2027 reconstruction plan.
+- `/ayos/docs/installation.html` — releases and installation notes.
 
-## Локальный просмотр
+## Blog and files
 
-```bash
-python3 -m http.server 8000
-```
+Blog posts belong in `blog/posts/*.md`. Small scripts, images and other downloads belong in `files/`.
 
-Открой `http://localhost:8000`.
+Run `npm run content:index` to regenerate `content-index.json`. Blog and files are read straight from GitHub content endpoints — same-origin copy first, then `raw.githubusercontent.com`, then the jsDelivr mirror. The GitHub REST API is never used, so there are no 60-requests-per-hour limits. If the static index is missing or outdated, the site rebuilds it live from the repository file tree via the jsDelivr data API (also unlimited), and finally falls back to a local browser cache for offline use. When the Cloudflare Workers origin (`workers.dev`) is connected later, its base URL goes into `WORKER_BASE` in `src/lib/githubContent.ts` and becomes the first remote source. No CDN can guarantee zero downtime, but every source has at least two fallbacks.
 
-## Обновление контента
+During production builds, the index is regenerated, then the Markdown posts, blog images, files, `CNAME`, `.nojekyll` and the existing root `ava.png` (when present) are copied into `dist/`. The uploaded DesignArena archive did not include `ava.png`, so keep that existing repository asset when merging this project.
 
-**Блог:** добавь Markdown-файл в `blog/posts/`. Заголовок статьи берётся из первой строки `# Заголовок`.
-
-**Файлы:** добавь скрипт, изображение или другой небольшой файл в `files/`.
-
-После изменений обнови индекс:
+## Development
 
 ```bash
-node scripts/generate-content-index.mjs
+npm install
+npm run dev
 ```
 
-`content-index.json` — обычный JSON-манифест, который GitHub Pages отдаёт как статический файл. Браузер загружает Markdown и файлы напрямую по их URL, при сбое основного URL пробует `raw.githubusercontent.com` и использует локальный кэш браузера. GitHub API не вызывается, поэтому API rate limit не применяется. При этом у GitHub Pages и CDN остаются собственные ограничения по трафику и доступности — гарантировать полное отсутствие перебоев нельзя.
+## Build
 
-## Cloudflare Workers — следующий этап
+```bash
+npm run build
+npm run preview
+```
 
-Когда будет подключён Cloudflare, контентный загрузчик можно направить на `workers.dev`, оставив структуру хранилища прежней: `blog/` для Markdown-публикаций и `files/` для небольших файлов. До появления Worker сайт продолжает работать со статическими файлами GitHub Pages.
-
-## Баннер
-
-Один и тот же присланный зимний городской кадр используется в баннере портфолио и в hero-секции AyOS. Для замены положи новый `banner.webp` в `assets/` и обнови CSS-фон `.banner` и `.a-hero`.
+Deploy the contents of `dist/` as the static site root. The multi-page build keeps direct URLs available on static hosts such as GitHub Pages.

@@ -1,9 +1,14 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Файлы — AyONE</title><meta name="description" content="Скрипты, конфиги, изображения и другие небольшие файлы AyONE."><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/assets/site.css"></head><body>
-<header class="topbar"><a class="brand" href="/"><span class="brand-mark">A</span> AyONE <small>~/files</small></a><nav class="navlinks"><a href="/">Главная</a><a href="/blog/">Блог</a><a href="/distros.html">Дистрибутивы</a><a href="/files/" aria-current="page">Файлы</a><a href="/ayos/">AyOS</a></nav><div class="nav-actions"><a class="icon-link" href="https://github.com/ayonelnx/ayonelnx.github.io/tree/main/files" target="_blank" rel="noopener">Папка files ↗</a><button class="menu-toggle" data-menu-toggle aria-label="Открыть меню">☰</button></div></header>
-<nav class="mobile-nav" data-mobile-menu><a href="/">Главная</a><a href="/blog/">Блог</a><a href="/distros.html">Дистрибутивы</a><a href="/files/">Файлы</a><a href="/ayos/">AyOS</a></nav>
-<main class="wrap" data-files-root><section class="page-head"><span class="eyebrow">/files · static assets</span><h1>Файлы</h1><p>Скрипты, конфиги, изображения и другие небольшие материалы. Каталог строится из содержимого папки <code>files/</code> в репозитории, сами файлы скачиваются напрямую с GitHub Pages.</p></section>
-<div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px"><input class="search" data-file-search placeholder="Поиск по имени файла…" aria-label="Поиск файлов"><a class="button secondary" href="https://github.com/ayonelnx/ayonelnx.github.io/tree/main/files" target="_blank" rel="noopener">Открыть папку на GitHub ↗</a></div>
-<div data-file-list class="grid" style="gap:9px"><div class="loading">Загружаю каталог…</div></div>
-<div class="notice" style="margin-top:20px">Файл можно добавить обычным коммитом в папку <code>files/</code>. После этого обнови индекс командой <code>node scripts/generate-content-index.mjs</code>. GitHub API для просмотра и скачивания не используется.</div>
-</main><div class="modal" data-file-preview role="dialog" aria-modal="true"><div class="modal-panel"><div class="modal-head"><strong data-preview-title>Preview</strong><button class="tiny-button" data-preview-close>Закрыть ✕</button></div><div class="modal-body"><pre data-preview-content></pre></div></div></div>
-<footer class="footer"><div class="wrap footer-inner"><span>© <span data-year></span> AyONE</span><a href="/">← На главную</a></div></footer><script src="/assets/site.js" defer></script><script src="/assets/content.js" defer></script><script>document.querySelector('[data-year]').textContent=new Date().getFullYear()</script></body></html>
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050505" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+    <title>Файлы — Ayone</title>
+  </head>
+  <body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body>
+</html>
