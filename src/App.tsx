@@ -24,7 +24,7 @@ import { Navbar } from './components/Navbar';
 import { BannerCanvas, WeatherType } from './components/BannerCanvas';
 import { SpotlightCard } from './components/SpotlightCard';
 import {
-  DiscordIcon,
+  MatrixIcon,
   TelegramIcon,
   TikTokIcon,
   YouTubeIcon,
@@ -174,12 +174,12 @@ export function App() {
       Icon: TikTokIcon,
     },
     {
-      id: 'discord',
-      name: t.socials.items.discord.name,
-      handle: t.socials.items.discord.handle,
-      desc: t.socials.items.discord.desc,
-      href: 'https://discord.com',
-      Icon: DiscordIcon,
+      id: 'matrix',
+      name: t.socials.items.matrix.name,
+      handle: t.socials.items.matrix.handle,
+      desc: t.socials.items.matrix.desc,
+      href: 'https://matrix.to/#/#ayonelinux:mozilla.org',
+      Icon: MatrixIcon,
     },
   ];
 
@@ -321,7 +321,7 @@ export function App() {
 
               <span className="inline-flex items-center gap-1.5 rounded-full border border-white/[0.08] bg-[#0d0d0d] px-3 py-1 text-[#b8b8b8]">
                 <Terminal className="h-3 w-3 text-[#888888]" />
-                <span>CachyOS / NixOS</span>
+                <span>NixOS</span>
               </span>
 
               <span className="inline-flex items-center gap-1.5 rounded-full border border-white/[0.08] bg-[#0d0d0d] px-3 py-1 text-[#b8b8b8]">
@@ -529,7 +529,7 @@ export function App() {
               </div>
             </section>
 
-            {/* SOCIALS: 4 Link Buttons Grid (YouTube, Telegram, TikTok, Discord) */}
+            {/* SOCIALS: 4 Link Buttons Grid (YouTube, Telegram, TikTok, Matrix) */}
             <section>
               <div className="mb-3.5 flex items-center justify-between">
                 <h2 className="font-mono-tech text-xs uppercase tracking-[0.14em] text-[#888888]">

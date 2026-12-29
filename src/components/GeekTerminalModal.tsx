@@ -97,9 +97,9 @@ export const GeekTerminalModal: React.FC<GeekTerminalModalProps> = ({
         '----------------------------',
         `User     : Artya (Ayone), ${age} y.o.`,
         'Host     : Lenovo IdeaPad Gaming 3 (82K2)',
-        'OS       : CachyOS / NixOS (x86_64)',
+        'OS       : NixOS (x86_64)',
         'WM       : Tiling WM + Noctalia shell',
-        'Phone    : iPhone 13',
+        'Phone    : iPhone 13, (Jailbreak) iPhone 7',
         `Time     : ${minskTime} (UTC+3 Minsk, Belarus)`,
         `Banner   : ${isBirthday ? 'birthday-confetti' : weather}`,
       ];

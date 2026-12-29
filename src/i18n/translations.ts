@@ -90,7 +90,7 @@ export interface TranslationContent {
         handle: string;
         desc: string;
       };
-      discord: {
+      matrix: {
         name: string;
         handle: string;
         desc: string;
@@ -134,10 +134,10 @@ export const translations: Record<Lang, TranslationContent> = {
       devices: {
         laptopName: 'Lenovo IdeaPad Gaming 3 (82K2)',
         laptopDesc: 'Основная рабочая станция — греет руки зимой и бодро собирает пакеты',
-        phoneName: 'iPhone 13',
+        phoneName: 'iPhone 13, (Jailbreak) iPhone 7',
         phoneDesc: 'Карманная камера для лайвов и единственный островок без ядра Linux',
-        osName: 'CachyOS, NixOS (WM + Noctalia)',
-        osDesc: 'Скорость оптимизированных сборок и декларативный дзен без лишнего шума',
+        osName: 'NixOS (WM + Noctalia)',
+        osDesc: 'Декларативный дзен NixOS и тайлинг-окружение без лишнего шума',
         locName: 'UTC+3 · Минск, Беларусь',
         locDesc: 'Локальное время, ночные конфиги и стабильный пинг',
       },
@@ -153,7 +153,7 @@ export const translations: Record<Lang, TranslationContent> = {
         editing: 'Монтаж',
       },
       notes: {
-        linux: 'CachyOS, NixOS, сборка собственного AyOS и кастом оконных менеджеров с Noctalia',
+        linux: 'NixOS, сборка собственного AyOS и кастом оконных менеджеров с Noctalia',
         content: 'Ролики про Linux и железо на основном канале + эксперименты и лайв на втором',
         design: 'Строгий монохром, минималистичные UI, превью и оформление окружений',
         vibecoding: 'Инди-утилиты, bash/python-скрипты, веб-визитки и автоматизация под себя',
@@ -200,9 +200,9 @@ export const translations: Record<Lang, TranslationContent> = {
           handle: '@ayonelinux',
           desc: 'короткие видео и эксперименты',
         },
-        discord: {
-          name: 'Discord',
-          handle: 'Сервер',
+        matrix: {
+          name: 'Matrix',
+          handle: '#ayonelinux:mozilla.org',
           desc: 'комьюнити',
         },
       },
@@ -242,10 +242,10 @@ export const translations: Record<Lang, TranslationContent> = {
       devices: {
         laptopName: 'Lenovo IdeaPad Gaming 3 (82K2)',
         laptopDesc: 'Main workstation — keeps hands warm in winter and compiles fast',
-        phoneName: 'iPhone 13',
+        phoneName: 'iPhone 13, (Jailbreak) iPhone 7',
         phoneDesc: 'Pocket camera for IRL clips and the lone non-Linux island on my desk',
-        osName: 'CachyOS, NixOS (WM + Noctalia)',
-        osDesc: 'Optimized daily speed paired with reproducible declarative calm',
+        osName: 'NixOS (WM + Noctalia)',
+        osDesc: 'Reproducible declarative setup with a tiling WM and no extra noise',
         locName: 'UTC+3 · Minsk, Belarus',
         locDesc: 'Local timezone, late-night dotfile edits, steady ping',
       },
@@ -261,7 +261,7 @@ export const translations: Record<Lang, TranslationContent> = {
         editing: 'Editing',
       },
       notes: {
-        linux: 'CachyOS, NixOS, building AyOS ISO, and ricing tiling WMs with Noctalia',
+        linux: 'NixOS, building AyOS ISO, and ricing tiling WMs with Noctalia',
         content: 'Linux & hardware deep-dives on main + raw experiments on the second channel',
         design: 'Strict monochrome systems, clean indie layouts, thumbnails & desktop shells',
         vibecoding: 'Indie web tools, shell scripts, config generators, and workflow hacks',
@@ -308,9 +308,9 @@ export const translations: Record<Lang, TranslationContent> = {
           handle: '@ayonelinux',
           desc: 'short videos & experiments',
         },
-        discord: {
-          name: 'Discord',
-          handle: 'Server',
+        matrix: {
+          name: 'Matrix',
+          handle: '#ayonelinux:mozilla.org',
           desc: 'community',
         },
       },
@@ -350,10 +350,10 @@ export const translations: Record<Lang, TranslationContent> = {
       devices: {
         laptopName: 'Lenovo IdeaPad Gaming 3 (82K2)',
         laptopDesc: 'Асноўная працоўная станцыя — грэе рукі ўзімку і шпарка збірае пакеты',
-        phoneName: 'iPhone 13',
+        phoneName: 'iPhone 13, (Jailbreak) iPhone 7',
         phoneDesc: 'Кішэнная камера для лайваў і адзіны астравок без ядра Linux',
-        osName: 'CachyOS, NixOS (WM + Noctalia)',
-        osDesc: 'Хуткасць аптымізаваных зборак і дэкларатыўны дзэн без лішняга шуму',
+        osName: 'NixOS (WM + Noctalia)',
+        osDesc: 'Дэкларатыўная зборка NixOS і тайлінг-асяроддзе без лішняга шуму',
         locName: 'UTC+3 · Мінск, Беларусь',
         locDesc: 'Мясцовы час, начныя канфігі і стабільны пінг',
       },
@@ -369,7 +369,7 @@ export const translations: Record<Lang, TranslationContent> = {
         editing: 'Мантаж',
       },
       notes: {
-        linux: 'CachyOS, NixOS, зборка ўласнага AyOS і кастам аконных менеджараў з Noctalia',
+        linux: 'NixOS, зборка ўласнага AyOS і кастам аконных менеджараў з Noctalia',
         content: 'Відэа пра Linux і жалеза на асноўным канале + эксперыменты на другім',
         design: 'Строгі манахром, мінімалістычныя інтэрфейсы, прэв’ю і афармленне асяроддзяў',
         vibecoding: 'Інды-ўтыліты, скрыпты, вэб-візітоўкі і аўтаматызацыя пад сябе',
@@ -416,9 +416,9 @@ export const translations: Record<Lang, TranslationContent> = {
           handle: '@ayonelinux',
           desc: 'кароткія відэа і эксперыменты',
         },
-        discord: {
-          name: 'Discord',
-          handle: 'Сервер',
+        matrix: {
+          name: 'Matrix',
+          handle: '#ayonelinux:mozilla.org',
           desc: 'кам’юніці',
         },
       },

@@ -20,11 +20,10 @@ export const TikTokIcon: React.FC<{ className?: string }> = ({ className = 'h-4 
   </svg>
 );
 
-export const DiscordIcon: React.FC<{ className?: string }> = ({ className = 'h-4 w-4' }) => (
+export const MatrixIcon: React.FC<{ className?: string }> = ({ className = 'h-4 w-4' }) => (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
-    <path d="M18.9 5.3A15.4 15.4 0 0 0 15 4a10.6 10.6 0 0 0-.5 1.1 14.3 14.3 0 0 0-5 0A10.6 10.6 0 0 0 9 4a15.4 15.4 0 0 0-3.9 1.3C2.6 9 2 12.6 2.3 16.1A15.8 15.8 0 0 0 7 18.5c.4-.5.7-1.1 1-1.7-.6-.2-1.1-.5-1.6-.8l.4-.3a11.3 11.3 0 0 0 10.4 0l.4.3c-.5.3-1 .6-1.6.8.3.6.6 1.2 1 1.7a15.8 15.8 0 0 0 4.7-2.4c.4-4.1-.7-7.7-2.8-10.8z" />
-    <circle cx="9.2" cy="12.5" r="1.15" fill="currentColor" stroke="none" />
-    <circle cx="14.8" cy="12.5" r="1.15" fill="currentColor" stroke="none" />
+    <path d="M4 20V10.5L12 4l8 6.5V20" />
+    <path d="M8.5 20v-6L12 11.2 15.5 14v6" />
   </svg>
 );
 
